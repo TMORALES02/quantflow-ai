@@ -1,0 +1,75 @@
+COSAS QUE PODRÍAN MEJORARSE MÁS ADELANTE
+
+No ahora necesariamente, pero futuras mejoras:
+
+1️⃣ Más contexto macro
+
+Actualmente GPT solo ve:
+
+régimen
+entropía
+transición
+
+Más adelante podrías agregar:
+
+VIX
+tasas
+SP500 breadth
+macro indicators
+
+Y la interpretación mejoraría muchísimo.
+
+2️⃣ Contexto temporal
+
+Ahora GPT no sabe si:
+
+entropy está subiendo
+o bajando
+
+Más adelante:
+podrías pasar:
+
+rolling entropy trend
+confidence trend
+
+Y eso haría el análisis más dinámico.
+
+3️⃣ Explicaciones por estado
+
+Podrías eventualmente incluir:
+
+Historically this regime was associated with...
+
+usando backtesting estadístico.
+
+Eso ya sería MUY fuerte.
+
+MUY IMPORTANTE
+
+NO le pediría:
+
+buy/sell signals
+
+Todavía no.
+
+Porque:
+
+el sistema no está backtesteado
+no tiene portfolio optimization
+no tiene execution logic
+no tiene risk-adjusted validation
+
+EL SIGUIENTE NIVEL (FUTURO)
+
+Más adelante podrías incluso pasar:
+
+portfolio allocations
+entry prices
+unrealized gains/losses
+exposure levels
+
+Y pedirle a GPT:
+
+Evaluate portfolio exposure under current probabilistic market conditions.
+
+Eso sería MUY fuerte.
